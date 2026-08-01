@@ -32,3 +32,5 @@ Plus **9 iOS apps** on the App Store — habit tracking, mood journaling, ambien
 ### Elsewhere
 
 [bokuwalily.com](https://bokuwalily.com) · [X](https://x.com/bokuwalily) · [Zenn](https://zenn.dev/bokuwalily)
+
+<!-- profile -->
