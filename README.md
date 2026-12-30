@@ -13,7 +13,6 @@ Design, build, deploy, and the boring parts after launch.
 |---|---|---|
 | **[claude-code-skills](https://github.com/bokuwalily/claude-code-skills)** | 75 battle-tested Claude Code skills, extracted from shipping 20+ apps solo | Markdown |
 | **[typesniff](https://github.com/bokuwalily/typesniff)** | DevTools extension that infers TypeScript types from live network responses | Chrome MV3 |
-| **[nakanohito-ai](https://github.com/bokuwalily/nakanohito-ai)** | Anonymous chat where you can't tell if the other side is a human or an AI | Workers + Durable Objects |
 
 More at **[bokuwalily.com](https://bokuwalily.com)**.
 
