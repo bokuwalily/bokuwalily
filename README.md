@@ -7,12 +7,6 @@ Design, build, deploy, and the boring parts after launch.
 
 ---
 
-### Things you can actually use
-
-| | | |
-|---|---|---|
-| **[claude-code-skills](https://github.com/bokuwalily/claude-code-skills)** | 75 battle-tested Claude Code skills, extracted from shipping 20+ apps solo | Markdown |
-
 More at **[bokuwalily.com](https://bokuwalily.com)**.
 
 ---
